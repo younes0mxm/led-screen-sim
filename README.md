@@ -5,6 +5,9 @@ By **DINJY** — turn any image, video or GIF into a simulated LED screen.
 **Live demo:** https://**`younes0mxm`**.github.io/led-screen-sim/
 # Preview
 <img width="419" height="421" alt="image" src="https://github.com/user-attachments/assets/72d0870f-2472-426b-ad01-acbecfcc9721" />
+<img width="420" height="422" alt="image" src="https://github.com/user-attachments/assets/aa178895-2939-4a57-b274-f39666e85da2" />
+<img width="420" height="412" alt="image" src="https://github.com/user-attachments/assets/f7902c39-d6b3-4c94-ab98-2ffaae324ec9" />
+<img width="421" height="421" alt="download (2)" src="https://github.com/user-attachments/assets/e5c2f598-cbce-4794-ac08-e0d63ff5f6b2" />
 
 
 ## Features
