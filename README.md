@@ -19,7 +19,7 @@ By **DINJY** — turn any image, video or GIF into a simulated LED screen.
 - Encode a clip to text (`LEDV1;...`) and paste it back to play without the original file
 - Presets, live code-style terminal, ambient music (Tone.js), Arabic / English UI
 
-## Media Soursec
+## Media Sources
 
 <img width="273" height="417" alt="image" src="https://github.com/user-attachments/assets/a633d5fd-871f-4648-a7fb-69b474d782af" />
 
